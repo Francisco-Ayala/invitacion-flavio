@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Graduación Promo 2026</title>
+<meta name="theme-color" content="#031a3f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Great+Vibes&family=Allura&family=Lora:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="locked">
+
+<canvas id="sparkles" aria-hidden="true"></canvas>
+<div class="frame-border" aria-hidden="true"></div>
+
+<!-- ============ 1. SOBRE ============ -->
+<section id="intro" class="intro" aria-label="Sobre de la invitación">
+  <div class="intro__glow" aria-hidden="true"></div>
+  <img class="intro__cap" src="images/gorro-dorado.svg" alt="">
+  <h1 class="title-display">GRADUACIÓN</h1>
+  <p class="intro__name" data-bind="nombres"></p>
+
+  <button class="envelope" id="envelope" aria-label="Presiona el sobre para abrir la invitación">
+    <svg viewBox="0 0 360 250" class="envelope__svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="envBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14397a"/><stop offset="1" stop-color="#0a2150"/></linearGradient>
+        <linearGradient id="envFlap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c4a98"/><stop offset="1" stop-color="#103070"/></linearGradient>
+        <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2b8"/><stop offset=".35" stop-color="#e3b640"/><stop offset=".7" stop-color="#a97913"/><stop offset="1" stop-color="#f4d36f"/></linearGradient>
+        <pattern id="lace" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="3.2" fill="none" stroke="#d9b24a" stroke-opacity=".28" stroke-width="1"/><circle cx="0" cy="0" r="3.2" fill="none" stroke="#d9b24a" stroke-opacity=".2" stroke-width="1"/><circle cx="14" cy="14" r="3.2" fill="none" stroke="#d9b24a" stroke-opacity=".2" stroke-width="1"/></pattern>
+        <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity=".45"/></filter>
+      </defs>
+      <g filter="url(#sh)">
+        <rect x="8" y="8" width="344" height="234" rx="4" fill="url(#envBody)" stroke="#caa13c" stroke-opacity=".7"/>
+        <path d="M8 242 L180 130 L352 242" fill="none" stroke="#caa13c" stroke-opacity=".35"/>
+        <path d="M8 8 L180 132 L352 8" fill="#0d2a62" opacity=".6"/>
+      </g>
+      <g class="envelope__flapwrap">
+        <path class="envelope__flap" d="M8 8 H352 C352 8 330 20 330 50 C300 78 250 82 215 130 Q180 160 145 130 C110 82 60 78 30 50 C30 20 8 8 8 8Z" fill="url(#envFlap)" stroke="#caa13c" stroke-opacity=".75"/>
+        <path d="M8 8 H352 C352 8 330 20 330 50 C300 78 250 82 215 130 Q180 160 145 130 C110 82 60 78 30 50 C30 20 8 8 8 8Z" fill="url(#lace)"/>
+        <g fill="none" stroke="#e8c868" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round">
+          <path d="M60 40 q22 28 60 38 q24 6 40 28"/><path d="M300 40 q-22 28 -60 38 q-24 6 -40 28"/>
+          <path d="M120 22 q10 20 36 30"/><path d="M240 22 q-10 20 -36 30"/>
+          <circle cx="180" cy="110" r="14"/><circle cx="180" cy="110" r="6"/>
+        </g>
+      </g>
+    </svg>
+    <span class="seal" aria-hidden="true">
+      <svg viewBox="0 0 100 100">
+        <defs>
+          <radialGradient id="sealG" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffeaa0"/><stop offset=".45" stop-color="#d6a431"/><stop offset="1" stop-color="#7d550c"/></radialGradient>
+        </defs>
+        <path d="M50 3 C62 2 66 9 76 10 C88 14 92 24 94 34 C98 46 96 56 92 66 C88 78 78 88 66 92 C56 98 44 98 34 92 C22 88 12 78 8 66 C2 54 4 42 8 32 C12 20 22 10 34 8 C40 5 45 3 50 3Z" fill="url(#sealG)" stroke="#7d550c" stroke-width="1.2"/>
+        <circle cx="50" cy="50" r="33" fill="none" stroke="#7d550c" stroke-opacity=".7" stroke-width="2"/>
+        <circle cx="50" cy="50" r="29" fill="none" stroke="#fff0b0" stroke-opacity=".5" stroke-width="1"/>
+        <path d="M24 44 L50 33 L76 44 L50 55Z" fill="#fff0b0" fill-opacity=".85" stroke="#7d550c" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M36 50 V60 Q50 67 64 60 V50" fill="none" stroke="#7d550c" stroke-width="2"/>
+        <path d="M30 47 V62" stroke="#7d550c" stroke-width="2"/>
+        <rect x="35" y="62" width="30" height="7" rx="3.5" fill="#fff0b0" fill-opacity=".8" stroke="#7d550c" stroke-width="1.3"/>
+      </svg>
+    </span>
+  </button>
+  <p class="intro__hint">Presiona el sobre para abrir la invitación</p>
+</section>
+
+<main id="invitacion" class="invitation" aria-hidden="true">
+
+  <!-- ============ 2. PORTADA ============ -->
+  <section class="hero">
+    <div class="hero__top reveal">
+      <img class="hero__cap" src="images/gorro-dorado.svg" alt="">
+      <h2 class="title-display">GRADUACIÓN</h2>
+      <p class="hero__name" data-bind="nombres"></p>
+      <p class="hero__promo" data-bind="promo"></p>
+      <p class="hero__school" data-bind="colegio"></p>
+      <p class="hero__career" data-bind="carrera"></p>
+    </div>
+    <div class="hero__photo">
+      <img src="images/graduado.jpg" alt="Flavio David Ayala García con su atuendo de graduación al atardecer">
+    </div>
+  </section>
+
+  <!-- ============ 3. FECHA + INVITACIÓN + AGRADECIMIENTOS ============ -->
+  <section class="datebar">
+    <div class="datebar__band reveal">
+      <p class="datebar__line"><span class="script" data-bind="mesTexto">Diciembre</span> <b data-bind="diaTexto">18</b></p>
+      <p class="datebar__year" data-bind="anioTexto">2026</p>
+    </div>
+  </section>
+
+  <section class="text-block reveal">
+    <p class="lead">Con gran satisfacción, comparto este momento tan especial. Tengo el honor de invitarlos a compartir conmigo este día tan especial, mi graduación!</p>
+    <h3 class="script script--xl">Agradecimientos</h3>
+    <p class="thanks"><strong class="accent">A Dios,</strong><br>por su infinita bondad, por su cuidado constante en cada detalle de mi vida, por guiar mis pasos.</p>
+  </section>
+
+  <!-- ============ 4. PADRES ============ -->
+  <section class="parents reveal">
+    <figure class="polaroid">
+      <img src="images/graduado-cuadrado.jpg" alt="Foto del graduado">
+      <figcaption>A mis <em>queridos</em> padres:</figcaption>
+    </figure>
+    <p class="parents__names">Cinthia García y Estanilado Ayala</p>
+    <p class="thanks">Gracias por estar a mi lado en cada paso de este camino, por su amor, apoyo, enseñanzas y por creer siempre en mí. Su acompañamiento y esfuerzo fueron fundamentales para que hoy pueda alcanzar este gran objetivo.<br>Este logro también es de ustedes.</p>
+    <p class="accent-italic">Gracias por ser mi fuerza y mi inspiración.</p>
+  </section>
+
+  <!-- ============ 5. SAVE THE DATE ============ -->
+  <section class="calendar reveal">
+    <h3 class="script script--xl">Save the Date</h3>
+    <div class="cal-title">
+      <span class="orn orn--l" aria-hidden="true"></span>
+      <h4 class="script script--lg" id="calTitle">Diciembre 2026</h4>
+      <span class="orn orn--r" aria-hidden="true"></span>
+    </div>
+    <div class="cal-grid" id="calGrid" role="grid" aria-label="Calendario"></div>
+    <div class="divider" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 2 C14 7 18 9 22 10 C18 12 14 14 12 22 C10 14 6 12 2 10 C6 9 10 7 12 2Z"/></svg><i></i></div>
+  </section>
+
+  <!-- ============ 6. CUENTA REGRESIVA + RECEPCIÓN ============ -->
+  <section class="countdown reveal">
+    <svg class="scroll-ico" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2b8"/><stop offset=".5" stop-color="#d9a92f"/><stop offset="1" stop-color="#8a6212"/></linearGradient></defs>
+      <g transform="rotate(-32 60 60)"><rect x="12" y="44" width="96" height="32" rx="14" fill="url(#gs)"/><ellipse cx="18" cy="60" rx="9" ry="16" fill="#f7e6a8" stroke="#8a6212"/><ellipse cx="18" cy="60" rx="4" ry="8" fill="none" stroke="#8a6212"/></g>
+      <path d="M50 52 q-14 -22 6 -24 q16 2 4 24 q18 -18 30 -4 q-4 16 -28 8 q10 22 -2 34 q-6 -18 -10 -34 q-16 8 -22 -4 q4 -12 22 0z" fill="#c9a43a" opacity=".95"/>
+    </svg>
+    <h3 class="script script--xl">Faltan...</h3>
+    <div class="counter" id="counter" role="timer" aria-live="off">
+      <div class="counter__nums"><span id="cd-d">00</span><i>:</i><span id="cd-h">00</span><i>:</i><span id="cd-m">00</span><i>:</i><span id="cd-s">00</span></div>
+      <div class="counter__labels"><span>DÍAS</span><span>HORAS</span><span>MINUTOS</span><span>SEGUNDOS</span></div>
+    </div>
+
+    <img class="emblem" src="images/gorro-dorado.svg" alt="">
+    <h3 class="script script--xl">Recepción</h3>
+    <p class="hora" data-bind="horaTexto"></p>
+    <p class="lugar" id="lugar"></p>
+    <a class="btn-gold" id="btnMapa" target="_blank" rel="noopener">Ubicación</a>
+  </section>
+
+  <!-- ============ 7. VESTIMENTA + CONFIRMAR ============ -->
+  <section class="dress reveal">
+    <div class="arch"><img src="images/graduado.jpg" alt="Graduado, código de vestimenta elegante"></div>
+    <h3 class="script script--xl">Código de Vestimenta</h3>
+    <p class="dress__code" data-bind="vestimenta"></p>
+
+    <svg class="books" viewBox="0 0 160 130" aria-hidden="true">
+      <defs><linearGradient id="bk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1d36e"/><stop offset=".5" stop-color="#c8982a"/><stop offset="1" stop-color="#7f5a10"/></linearGradient></defs>
+      <rect x="12" y="92" width="136" height="26" rx="3" fill="url(#bk)"/><rect x="12" y="92" width="136" height="6" fill="#fff0b0" opacity=".45"/>
+      <rect x="22" y="64" width="116" height="26" rx="3" fill="#0f2f70" stroke="#d9a92f"/><rect x="22" y="64" width="116" height="5" fill="#d9a92f" opacity=".6"/>
+      <rect x="30" y="38" width="100" height="24" rx="3" fill="url(#bk)"/><rect x="30" y="38" width="100" height="5" fill="#fff0b0" opacity=".45"/>
+      <rect x="40" y="14" width="80" height="22" rx="3" fill="#0f2f70" stroke="#d9a92f"/>
+      <path d="M80 8 l4 9 l9 1 l-7 6 l2 9 l-8 -5 l-8 5 l2 -9 l-7 -6 l9 -1z" fill="#fff0b0" transform="translate(0 -4) scale(.9) translate(8 0)"/>
+    </svg>
+
+  </section>
+
+  <!-- ============ INVITADOS ============ -->
+  <section class="guests reveal">
+    <div class="guests__card">
+      <div class="guests__people" id="guestIcons" aria-hidden="true"></div>
+      <p class="guests__small">Invitación válida para</p>
+      <p class="guests__big"><span id="guestNum">4</span> <span id="guestWord">personas</span></p>
+    </div>
+  </section>
+
+  <!-- ============ CONFIRMAR ASISTENCIA ============ -->
+  <section class="dress reveal rsvp">
+    <h3 class="script script--xl">Confirmar Asistencia</h3>
+    <p class="thanks thanks--sm" id="rsvpText"></p>
+    <button class="btn-gold" id="btnConfirmar" type="button">Confirmar</button>
+  </section>
+
+  <!-- ============ 8. TE ESPERO ============ -->
+  <section class="closing reveal">
+    <div class="medallion">
+      <img class="medallion__cap" src="images/gorro-dorado.svg" alt="">
+      <div class="medallion__ring"><img src="images/graduado-cuadrado.jpg" alt="Graduado"></div>
+    </div>
+    <h3 class="script script--xl">Te espero!</h3>
+  </section>
+
+  <!-- ============ MARCA ============ -->
+  <footer class="brand reveal">
+    <span class="brand__rule" aria-hidden="true"></span>
+    <p class="brand__ask">¿Quieres una invitación como esta para tu evento?</p>
+    <p class="brand__name" id="brandName">FA.DISEÑOS_DIGITALES</p>
+    <div class="brand__icons">
+      <a id="brandIg" class="brand__ico" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
+      </a>
+      <a id="brandWa" class="brand__ico" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.2c.2-.5.6-.5.9-.5.3 0 .4.3.6.8s.4 1 .2 1.3c-.2.3-.4.5-.2.8.5.9 1.3 1.7 2.3 2.2.3.1.5 0 .7-.2.3-.3.4-.5.8-.4.4.2 1.1.5 1.2.7.1.2.1.6-.1 1.1-.3.6-1.2 1-1.9 1-1 0-2.7-.7-4.1-2-1.3-1.2-2.2-2.7-2.3-3.7 0-.5.2-1 .5-1.5z" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </footer>
+
+</main>
+
+<!-- Diálogo de confirmación -->
+<dialog id="rsvpDialog" class="dialog">
+  <form method="dialog" id="rsvpForm" class="dialog__box">
+    <h3 class="script script--lg">Confirmar Asistencia</h3>
+    <label>Tu nombre<input id="rsvpNombre" required autocomplete="name" placeholder="Nombre y apellido"></label>
+    <label>Cantidad de personas<select id="rsvpCant"></select></label>
+    <div class="dialog__actions">
+      <button type="button" class="btn-ghost" id="rsvpCancel">Cancelar</button>
+      <a class="btn-gold btn-gold--sm" id="rsvpGo" target="_blank" rel="noopener" href="#">Enviar por WhatsApp</a>
+    </div>
+  </form>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
